@@ -306,9 +306,7 @@ describe('FloodRelay — Request-Based Route Visibility on Operator Live Map', (
 
     // Only 1 route polyline rendered (Request 1's route)
     expect(capturedPolylines).toHaveLength(1);
-    expect(capturedPolylines[0]?.positions).toEqual(
-      assignment.routes![0]?.geometry?.coordinates,
-    );
+    expect(capturedPolylines[0]?.positions).toEqual(assignment.routes![0]?.geometry?.coordinates);
 
     // Verifies Unit is truck 1 serving Request 1
     expect(html).toContain('Serves Selected Request');
@@ -338,9 +336,7 @@ describe('FloodRelay — Request-Based Route Visibility on Operator Live Map', (
 
     // Only 1 route polyline rendered (Request 2's route)
     expect(capturedPolylines).toHaveLength(1);
-    expect(capturedPolylines[0]?.positions).toEqual(
-      assignment.routes![1]?.geometry?.coordinates,
-    );
+    expect(capturedPolylines[0]?.positions).toEqual(assignment.routes![1]?.geometry?.coordinates);
 
     // Request 1's route is completely gone, only Request 2's route is rendered
     expect(html).toContain('Serves Selected Request');
@@ -372,10 +368,7 @@ describe('FloodRelay — Request-Based Route Visibility on Operator Live Map', (
 
     // Find the marker corresponding to req1
     const req1Marker = capturedMarkers.find(
-      (m) =>
-        Array.isArray(m.position) &&
-        m.position[0] === req1.lat &&
-        m.position[1] === req1.lng,
+      (m) => Array.isArray(m.position) && m.position[0] === req1.lat && m.position[1] === req1.lng,
     );
     expect(req1Marker).toBeDefined();
 

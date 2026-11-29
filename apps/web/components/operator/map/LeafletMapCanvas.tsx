@@ -692,10 +692,7 @@ export default function LeafletMapCanvas({
                   key={seg.key}
                   positions={seg.positions}
                   pathOptions={{
-                    color:
-                      tileTheme === 'standard'
-                        ? '#1d4ed8'
-                        : '#60a5fa',
+                    color: tileTheme === 'standard' ? '#1d4ed8' : '#60a5fa',
                     weight: seg.style.weight + 2,
                     opacity: 1.0,
                     lineCap: 'round',

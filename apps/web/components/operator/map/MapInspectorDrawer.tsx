@@ -147,8 +147,8 @@ export function MapInspectorDrawer({
                 info
               </span>
               <span className="text-[11px] leading-tight">
-                No route assigned to this request yet. Click{' '}
-                <strong>Plan Assignment</strong> below to calculate rescue mission.
+                No route assigned to this request yet. Click <strong>Plan Assignment</strong> below
+                to calculate rescue mission.
               </span>
             </div>
           )}
