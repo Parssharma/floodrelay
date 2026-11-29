@@ -1,7 +1,6 @@
 import express from 'express';
 import vercelApp from './services/api/src/vercel.js';
 
-const app = express();
-app.use(vercelApp);
+void express;
 
-export default app;
+export default vercelApp;
